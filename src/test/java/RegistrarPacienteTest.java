@@ -35,7 +35,7 @@ public class RegistrarPacienteTest {
 
     @Test
     public void noDeberiaRegistrarNombreVacio() {
-        assertFalse(sistema.registrarPaciente("P001", ""));
+        assertFalse(sistema.registrarPaciente("P001", "",2));
         assertFalse(sistema.registrarPaciente("P001", "   ", 2));
     }
 
